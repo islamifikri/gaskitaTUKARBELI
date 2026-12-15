@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GasKita – Pesan Gas LPG Online</title>
+<meta name="description" content="GasKita: pesan gas LPG 3 kg, 5,5 kg, dan 12 kg secara online, diantar atau diambil langsung.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#beranda"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="16" rx="5" fill="#BC6C25"/><rect x="9" y="2" width="6" height="5" rx="1.5" fill="#283618"/></svg><span data-s="name">GasKita</span></a>
+  <nav id="nav"><a href="#beranda">Beranda</a><a href="#produk">Produk</a><a href="#tukar">Tukar Gas</a><a href="#tentang">Tentang Kami</a><a href="#artikel">Artikel</a><a href="#kontak">Kontak</a></nav>
+  <button class="icon" id="cartBtn" aria-label="Buka keranjang">Keranjang <span class="badge" id="cartCount">0</span></button>
+  <button class="icon menu" id="menuBtn" aria-label="Menu">Menu</button>
+</header>
+<main>
+<section class="hero" id="beranda">
+  <div class="hero-t">
+    <h1>Gas Habis? GasKita Solusinya!</h1>
+    <p>Pesan tabung LPG 3 kg, 5,5 kg, atau 12 kg dari ponsel. Pilih diantar ke rumah atau ambil langsung di toko, lalu toko akan mengonfirmasi pesanan Anda lewat WhatsApp.</p>
+    <a class="btn big" href="#produk">Pesan Sekarang</a>
+  </div>
+  <div class="hero-v" id="hero3d"><img class="fallback" alt="Ilustrasi tabung gas LPG" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 260'%3E%3Crect x='90' y='8' width='20' height='20' rx='5' fill='%23283618'/%3E%3Crect x='76' y='24' width='48' height='22' rx='6' fill='%23283618'/%3E%3Crect x='45' y='44' width='110' height='194' rx='48' fill='%23606C38'/%3E%3Crect x='45' y='118' width='110' height='40' fill='%23F5F1E8'/%3E%3C/svg%3E"></div>
+</section>
+
+<section id="produk" class="sec">
+  <h2>Produk unggulan</h2>
+  <div class="tools"><input id="search" type="search" placeholder="Cari produk, misalnya 12 kg" aria-label="Cari produk">
+    <div id="chips" class="chips"><button class="on" data-f="all">Semua jenis</button><button data-f="3 kg">3 kg</button><button data-f="5,5 kg">5,5 kg</button><button data-f="12 kg">12 kg</button></div></div>
+  <div class="grid" id="grid"></div>
+  <p class="note">Harga LPG 3 kg mengikuti ketentuan wilayah yang berlaku. Semua pesanan menunggu konfirmasi toko.</p>
+</section>
+
+<section class="sec xsec" id="tukar"><h2>Tukar gas: bawa tabung kosong, dapat tabung isi</h2>
+  <p class="wide">Sudah punya tabung sendiri? Pilih <b>Tukar gas</b> pada produk. Anda hanya membayar isinya, jadi harganya lebih murah daripada beli baru. Saat pesanan diantar, kurir mengambil tabung kosong Anda. Jika ambil di toko, bawa tabung kosong saat datang.</p>
+  <p class="wide muted">Tabung yang ditukar harus berukuran sama dan masih layak pakai. Toko berhak menolak tabung yang rusak atau bocor.</p>
+  <a class="btn alt" href="#produk">Lihat harga tukar</a></section>
+
+<section class="sec alt"><h2>Kenapa pesan di GasKita</h2>
+  <div class="cols"><div><h3>Diantar atau ambil sendiri</h3><p>Pilih metode yang pas. Ongkir tampil jelas sebelum Anda memesan.</p></div>
+  <div><h3>Stok terlihat langsung</h3><p>Anda tahu tabung tersedia atau tidak sebelum mengisi alamat.</p></div>
+  <div><h3>Konfirmasi lewat WhatsApp</h3><p>Pesanan dikirim ke toko dengan rincian lengkap, tanpa mengetik ulang.</p></div></div></section>
+
+<section class="sec"><h2>Cara memesan</h2>
+  <ol class="how"><li><b>Pilih tabung</b> dan jenisnya: beli baru atau tukar gas.</li><li><b>Masukkan ke keranjang</b> dan atur jumlahnya.</li><li><b>Isi data pesanan</b> dan pilih diantar atau ambil di toko.</li><li><b>Kirim lewat WhatsApp</b> lalu tunggu konfirmasi toko.</li></ol></section>
+
+<section class="sec alt" id="lacak"><h2>Cek status pesanan</h2>
+  <form id="trackForm" class="track"><input id="tId" placeholder="Nomor pesanan, contoh GK-DEMO1" required><input id="tPhone" placeholder="Nomor WhatsApp, contoh 081200000000" required><button class="btn">Cek status</button></form>
+  <div id="tOut"></div></section>
+
+<section class="sec"><h2>Kata pelanggan</h2>
+  <div class="cols"><blockquote>Pesan malam, paginya sudah diantar. Praktis untuk warung saya.<cite>Contoh testimoni – Ibu Sari, pemilik warung</cite></blockquote>
+  <blockquote>Stok jelas dan tidak perlu telepon dulu. Tinggal kirim WhatsApp.<cite>Contoh testimoni – Pak Andi, rumah tangga</cite></blockquote>
+  <blockquote>Tabung 12 kg untuk katering selalu siap saat acara besar.<cite>Contoh testimoni – Dapur Nusa, katering</cite></blockquote></div></section>
+
+<section id="artikel" class="sec alt"><h2>Seputar LPG</h2><div class="grid" id="articles"></div></section>
+
+<section id="tentang" class="sec"><h2>Tentang kami</h2>
+  <p class="wide"><span data-s="name">GasKita</span> membantu rumah tangga, UMKM, warung makan, dan restoran memesan gas LPG tanpa harus keliling mencari stok. GasKita adalah toko demo dan bukan pangkalan resmi atau penyalur LPG bersubsidi, kecuali sudah diverifikasi oleh pemiliknya.</p>
+  <p class="wide muted" data-s="shipping"></p></section>
+</main>
+
+<footer id="kontak"><div class="fgrid">
+  <div><h3 data-s="name">GasKita</h3><p>Penjualan dan pengantaran gas LPG.</p></div>
+  <div><h3>Kontak</h3><p data-s="address"></p><p data-s="hours"></p><p><a data-wa href="#" target="_blank" rel="noopener">Chat WhatsApp</a></p></div>
+  <div><h3>Media sosial</h3><p><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a> · <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a> · <a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a></p><p><a href="admin.html">Masuk admin</a></p></div></div>
+  <p class="copy">© <span id="year"></span> GasKita. Situs demo; pesanan tersimpan di browser Anda.</p></footer>
+
+<div id="scrim" class="scrim"></div>
+<aside id="cart" aria-label="Keranjang"><div class="cart-h"><h2>Keranjang</h2><button class="icon" id="cartClose">Tutup</button></div>
+  <div id="cartItems"></div><div class="cart-f"><p class="tot"><span>Subtotal</span><b id="cartSub">Rp0</b></p><button class="btn big" id="toCheckout">Lanjut ke checkout</button></div></aside>
+
+<dialog id="dlgProduct"><button class="x" data-close aria-label="Tutup">×</button><div id="pdBody" class="pd"></div></dialog>
+
+<dialog id="dlgCheckout"><button class="x" data-close aria-label="Tutup">×</button>
+  <form id="coForm" novalidate><h2>Checkout</h2>
+    <ul id="coLines" class="clines"></ul>
+    <label>Nama lengkap<input id="fName" autocomplete="name"></label><p class="err" id="eName"></p>
+    <label>Nomor WhatsApp<input id="fPhone" inputmode="tel" autocomplete="tel" placeholder="081234567890"></label><p class="err" id="ePhone"></p>
+    <fieldset><legend>Metode penerimaan</legend><label class="rad"><input type="radio" name="method" value="delivery" checked> Diantar</label><label class="rad"><input type="radio" name="method" value="pickup"> Ambil di toko</label></fieldset>
+    <div id="fAddrWrap"><label>Alamat pengantaran<textarea id="fAddr" rows="2"></textarea></label><p class="err" id="eAddr"></p></div>
+    <label>Catatan pesanan (opsional)<textarea id="fNote" rows="2"></textarea></label>
+    <p class="warn" id="xNote" hidden>Ada item tukar gas. Siapkan tabung kosong ukuran yang sama. Kurir akan mengambilnya saat mengantar, atau bawa ke toko jika Anda ambil sendiri.</p>
+    <div class="sum"><p><span>Subtotal</span><b id="sumSub"></b></p><p><span>Ongkir</span><b id="sumFee"></b></p><p class="tot"><span>Total</span><b id="sumTotal"></b></p></div>
+    <button class="btn big">Buat pesanan</button></form>
+  <div id="coDone" hidden><h2>Pesanan tersimpan</h2><p>Nomor pesanan Anda <b id="doneId"></b>. Simpan nomor ini untuk mengecek status.</p>
+    <p>Langkah terakhir: kirim rincian ke toko lewat WhatsApp. Pesanan diproses setelah toko mengonfirmasi.</p>
+    <a class="btn big" id="doneWa" target="_blank" rel="noopener">Kirim lewat WhatsApp</a> <button class="btn ghost" data-close>Selesai</button></div></dialog>
+
+<dialog id="dlgArticle"><button class="x" data-close aria-label="Tutup">×</button><div id="arBody" class="ar"></div></dialog>
+<div id="toast" role="status"></div>
+<script src="js/store.js"></script><script src="js/main.js"></script><script src="js/motion.js"></script>
+</body></html>
